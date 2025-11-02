@@ -140,7 +140,7 @@ This project is open source and available under the [MIT License](LICENSE).
 ## 👨‍💻 Author
 
 **Your Name**
-- GitHub: [@YOUR_USERNAME](https://github.com/YOUR_USERNAME)
+- GitHub: [@Raman Tripathi](https://github.com/DevolRaman750)
 
 ## 🙏 Acknowledgments
 
